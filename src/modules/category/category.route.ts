@@ -2,7 +2,7 @@ import { Router } from 'express';
 
 import Auth from '@middlewares/auth';
 import Controller from './category.controller';
-import Validator from './category.validator';
+// import Validator from './category.validator';
 
 const router = Router();
 
@@ -12,7 +12,7 @@ router
   Auth.isAuthenticated,
 )
 .get(
-  Validator.queryParams,
+  // Validator.queryParams,
   Controller.findAll,
 );
 
